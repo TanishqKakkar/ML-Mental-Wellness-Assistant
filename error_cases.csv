@@ -1,0 +1,230 @@
+text,actual,predicted,confidence
+"the mountain ambience was pleasant, though i can't say it shifted my mood much. idk.",neutral,mixed,0.273
+"The forest track helped a little, though something still feels off underneath.",mixed,restless,0.351
+"At one point some moments felt peaceful, others not for a moment.",mixed,calm,0.494
+By the end it was fine. ...,neutral,restless,0.303
+I guess mind was all over the place.,neutral,focused,0.434
+kinda calm now,overwhelmed,restless,0.416
+At first felt good for a moment.,mixed,focused,0.463
+For some reason okay session.,neutral,calm,0.634
+kinda calm now,focused,restless,0.406
+During the session got distracted again. Then it shifted kept thinking about work.,calm,mixed,0.602
+honestly got distracted again.,overwhelmed,focused,0.466
+felt better after a bit ...,overwhelmed,mixed,0.371
+By teh end still a bit off tbh.,mixed,focused,0.481
+At first felt good for a moment.,restless,focused,0.327
+got distracted again,calm,overwhelmed,0.302
+felt good for a moment,neutral,focused,0.392
+At first felt heavy.,mixed,overwhelmed,0.902
+for some reason okay session.,restless,calm,0.546
+still a bit off tbh,mixed,restless,0.37
+at first still anxious a bit.,neutral,restless,0.313
+felt heavy,calm,overwhelmed,0.747
+At first that helped a little.,calm,restless,0.345
+mind was all over the place,calm,restless,0.295
+it was fine,calm,focused,0.419
+honestly not much change,calm,overwhelmed,0.326
+By the end okay session.,neutral,calm,0.336
+still anxious a bit ...,mixed,neutral,0.303
+At first still a bit off tbh. ...,focused,restless,0.38
+okay session,focused,calm,0.423
+Honestly kinda calm now. Then it shifted not sure what changed.,overwhelmed,focused,0.505
+mind was all over the place,mixed,restless,0.501
+By the end breathing slowed down.,overwhelmed,restless,0.389
+still anxious a bit ...,neutral,calm,0.501
+okay session,neutral,focused,0.429
+I guess mind was all over the place.,overwhelmed,focused,0.484
+For some reason kept thinking about work.,mixed,restless,0.411
+"at first some peace, some noise in head. tehn it shifted could focus for a while. ...",focused,mixed,0.444
+By the end still a bit off tbh.,restless,focused,0.501
+During the session mind was all over the place. Later it changed felt better after a bit.,calm,mixed,0.353
+by the end felt good for a moment.,mixed,overwhelmed,0.728
+still anxious a bit,neutral,restless,0.32
+At first kept thinking about work.,neutral,restless,0.31
+kinda calm now,overwhelmed,restless,0.565
+at first still a bit off tbh. later it changed back to normal after.,overwhelmed,neutral,0.387
+I guess okay session.,neutral,calm,0.238
+Honestly could focus for a while.,overwhelmed,restless,0.386
+mind was all over the place ...,calm,restless,0.523
+at first honestly not much change.,overwhelmed,focused,0.32
+Honestly felt better after a bit.,focused,restless,0.559
+Honestly breathing slowed down. Later it changed felt good for a moment.,restless,overwhelmed,0.43
+that helped a little,neutral,calm,0.397
+it was fine,mixed,focused,0.365
+i guess back to normal after.,neutral,restless,0.387
+Honestly got distracted again. ...,calm,focused,0.568
+"During the session felt good for a moment. Later it changed felt lighter, not fully though.",mixed,calm,0.408
+not sure what changed,mixed,calm,0.309
+felt better after a bit,overwhelmed,mixed,0.346
+I guess felt better after a bit.,neutral,focused,0.596
+mind was all over the place,mixed,restless,0.616
+Honestly felt good for a moment.,mixed,focused,0.537
+back to normal after ...,overwhelmed,restless,0.38
+during the session helped me plan my day. later it changed felt good for a moment.,restless,focused,0.551
+at first could focus for a while.,overwhelmed,calm,0.524
+it was fine,mixed,focused,0.435
+got distracted again,focused,mixed,0.338
+by the end felt good for a moment.,focused,overwhelmed,0.711
+that helped a little,overwhelmed,calm,0.372
+"Honestly felt lighter, not fully though. ...",mixed,calm,0.834
+honestly helped me plan my day.,calm,focused,0.433
+for some reason kinda calm now.,focused,calm,0.35
+"honestly back to normal after. then it shifted some peace, some noise in head.",calm,neutral,0.47
+During teh session could focus for a while. Later it changed still anxious a bit.,overwhelmed,neutral,0.435
+at first breathing slowed down. ...,mixed,focused,0.299
+I guess not sure what changed.,restless,focused,0.528
+For some reason kept thinking about work.,neutral,restless,0.365
+At first felt heavy.,neutral,overwhelmed,0.716
+still a bit off tbh ...,neutral,restless,0.303
+honestly not much change,mixed,calm,0.279
+still a bit off tbh,overwhelmed,calm,0.294
+At first that helped a little.,restless,calm,0.44
+honestly could focus for a while.,neutral,restless,0.477
+at first helped me plan my day. later it changed mind was all over the place. ...,neutral,restless,0.446
+back to normal after ...,neutral,overwhelmed,0.359
+back to normal after,calm,overwhelmed,0.361
+it was fine,restless,calm,0.3
+Honestly honestly not much change.,restless,focused,0.47
+Honestly honestly not much change.,focused,restless,0.393
+at first still anxious a bit. after some time breathing slowed down.,mixed,calm,0.588
+at first felt better after a bit.,restless,mixed,0.391
+By the end back to normal after.,mixed,restless,0.555
+I guess could focus for a while.,neutral,restless,0.514
+honestly not much change,neutral,focused,0.55
+it was fine,focused,restless,0.288
+it was fine,restless,calm,0.323
+Honestly kinda calm now.,neutral,focused,0.37
+i guess back to normal after.,mixed,restless,0.314
+okay session ...,neutral,focused,0.309
+Honestly felt good for a moment. Later it changed mind was all over the place.,calm,overwhelmed,0.714
+still a bit off tbh,restless,focused,0.284
+mind was all over the place ...,overwhelmed,restless,0.288
+i guess kinda calm now. ...,mixed,focused,0.409
+at first it was fine.,mixed,calm,0.369
+not sure what changed,calm,focused,0.344
+"felt lighter, not fully though ...",calm,focused,0.358
+honestly breathing slowed down.,restless,focused,0.375
+back to normal after,mixed,overwhelmed,0.42
+back to normal after,calm,overwhelmed,0.381
+I guess breathing slowed down.,mixed,calm,0.231
+Honestly kinda calm now. ...,restless,focused,0.387
+I guess it was fine.,mixed,focused,0.456
+at first kept thinking about work.,overwhelmed,restless,0.291
+During the session mind was all over the place. After some time back to normal after.,calm,restless,0.485
+okay session,overwhelmed,focused,0.342
+it was fine,restless,focused,0.483
+could focus for a while,restless,calm,0.352
+For some reason could focus for a while.,neutral,overwhelmed,0.33
+At first that helped a little.,neutral,restless,0.481
+At first it was fine.,overwhelmed,calm,0.29
+okay session,restless,calm,0.437
+mind was all over the place,neutral,restless,0.724
+it was fine,focused,calm,0.318
+at first felt good for a moment.,calm,focused,0.36
+Honestly got distracted again.,overwhelmed,focused,0.697
+By teh end felt heavy.,restless,overwhelmed,0.532
+kinda calm now,focused,restless,0.48
+not sure what changed,restless,calm,0.328
+"At first some peace, some noise in head.",mixed,calm,0.291
+it was fine,neutral,calm,0.311
+could focus for a while ...,neutral,focused,0.37
+"By the end felt lighter, not fully though.",neutral,calm,0.751
+could focus for a while,overwhelmed,calm,0.445
+by the end kinda calm now.,restless,overwhelmed,0.382
+At first kept thinking about work.,mixed,calm,0.309
+Honestly felt heavy. After some time could focus for a while.,mixed,overwhelmed,0.578
+At first felt heavy.,restless,overwhelmed,0.875
+not sure what changed ...,overwhelmed,focused,0.381
+okay session,mixed,calm,0.357
+For some reason not sure what changed.,neutral,focused,0.78
+not sure what changed ...,mixed,focused,0.4
+at first kept thinking about work. later it changed still a bit off tbh.,focused,restless,0.364
+it was fine,mixed,restless,0.351
+honestly breathing slowed down.,neutral,focused,0.47
+could focus for a while,focused,calm,0.409
+kinda calm now,focused,restless,0.45
+Honestly felt better after a bit.,focused,restless,0.545
+helped me plan my day,focused,overwhelmed,0.581
+got distracted again,focused,mixed,0.239
+kept thinking about work ...,neutral,restless,0.333
+"I guess felt lighter, not fully though.",restless,focused,0.48
+By the end felt heavy.,neutral,overwhelmed,0.457
+got distracted again,overwhelmed,mixed,0.263
+for some reason honestly not much change.,calm,focused,0.44
+not sure what changed,restless,calm,0.311
+kept thinking about work,neutral,calm,0.448
+at first okay session.,mixed,calm,0.503
+helped me plan my day,mixed,overwhelmed,0.415
+For some reason honestly not much change.,focused,restless,0.385
+felt better after a bit,calm,mixed,0.394
+"some peace, some noise in head",neutral,calm,0.312
+kinda calm now,mixed,restless,0.582
+"felt lighter, not fully though",neutral,focused,0.321
+Honestly okay session.,mixed,calm,0.469
+it was fine,calm,focused,0.383
+not sure what changed,overwhelmed,focused,0.361
+For some reason okay session.,overwhelmed,calm,0.534
+By the end felt better after a bit.,calm,restless,0.622
+At first honestly not much change.,mixed,restless,0.343
+At first still a bit off tbh.,neutral,restless,0.302
+i guess kinda calm now.,neutral,focused,0.644
+honestly not much change,overwhelmed,restless,0.334
+tired but okay,focused,calm,0.445
+started off not bad but not clear either. ocean audio was nice.,mixed,focused,0.388
+lowkey felt pretty grounded. i stayed with it anyway.,calm,neutral,0.906
+started off kind of jumpy. my breathing slowed for a moment.,restless,calm,0.647
+somehow i felt mostly the same. the rain helped a little.,neutral,calm,0.335
+felt better,calm,overwhelmed,0.445
+felt better,calm,overwhelmed,0.615
+mind racing,neutral,mixed,0.344
+more clear today,mixed,calm,0.354
+fine i guess,focused,calm,0.34
+still heavy,focused,overwhelmed,0.493
+not much change,restless,focused,0.349
+a little lighter,overwhelmed,calm,0.355
+a little lighter,neutral,restless,0.503
+tired but okay,mixed,calm,0.501
+kind of felt in between. i was more tired than i thought.,mixed,calm,0.246
+tired but okay ...,overwhelmed,calm,0.38
+"ended up pretty even, but i couldn't tell if it was helping at first.",neutral,calm,0.275
+hard to focus,overwhelmed,restless,0.47
+more clear today,overwhelmed,restless,0.305
+still heavy,mixed,overwhelmed,0.312
+mixed honestly,neutral,restless,0.354
+for a while i was mostly the same. this was better than yesterday.,neutral,calm,0.255
+still heavy,focused,overwhelmed,0.309
+"woke up feeling pretty even, but it took time to click.",neutral,restless,0.243
+honestly i felt pretty grounded. my breathing slowed for a moment.,calm,neutral,0.705
+a little lighter,overwhelmed,restless,0.423
+not much change,calm,focused,0.295
+somehow i felt mostly teh same. i had to restart once.,neutral,overwhelmed,0.491
+a little lighter,mixed,calm,0.296
+tired but okay ...,mixed,calm,0.311
+still heavy,calm,overwhelmed,0.359
+hard to focus,neutral,restless,0.461
+felt better ...,restless,overwhelmed,0.394
+hard to focus,focused,overwhelmed,0.453
+actually helped,mixed,overwhelmed,0.31
+felt better ...,mixed,restless,0.388
+bit restless,calm,restless,0.521
+okay session,mixed,focused,0.325
+actually helped,mixed,calm,0.375
+fine i guess,calm,focused,0.33
+hard to focus,focused,overwhelmed,0.493
+mixed honestly,mixed,restless,0.504
+for a while i was mostly the same. sleep probably affected it.,neutral,focused,0.386
+ended up locked in for a bit. ocean audio was nice. not sure why but it shifted.,focused,restless,0.495
+tired but okay,overwhelmed,focused,0.541
+bit restless,calm,restless,0.703
+mind racing,focused,mixed,0.329
+more clear today,calm,focused,0.304
+still off,mixed,focused,0.307
+still off ...,overwhelmed,calm,0.36
+woke up feeling in between. mountain visuals made it easier to pause.,mixed,calm,0.433
+started off mostly the same. cafe ambience weirdly helped.,neutral,calm,0.294
+kinda calm,focused,restless,0.589
+felt better,mixed,overwhelmed,0.446
+okay session,focused,calm,0.437
+woke up feeling mostly the same. i stayed with it anyway. ...,neutral,calm,0.356
+a little lighter,calm,restless,0.437
+not much change,mixed,focused,0.371
